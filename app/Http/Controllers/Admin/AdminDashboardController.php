@@ -9,6 +9,11 @@ use App\Models\Pesan;
 
 class AdminDashboardController extends Controller
 {
+    public function redirectToDashboard()
+    {
+        return redirect()->route('admin.dashboard');
+    }
+
     public function index()
     {
         // Total normal

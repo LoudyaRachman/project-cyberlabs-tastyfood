@@ -56,7 +56,7 @@ Route::middleware('auth')->get('/dashboard', [PageController::class, 'dashboard'
 Route::prefix('admin')->middleware(['auth'])->group(function () {
 
     // Dashboard
-    Route::get('/', fn() => redirect()->route('admin.dashboard'));
+    Route::get('/', [AdminDashboardController::class, 'redirectToDashboard']);
     Route::get('/dashboard', [AdminDashboardController::class, 'index'])->name('admin.dashboard');
 
     /*
