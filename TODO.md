@@ -26,9 +26,9 @@
 - [x] Konfigurasi storage:link di start command
 - [ ] Konfigurasi Mailtrap untuk email (setting manual di Dashboard Railway)
 
-## ⬜ Tahap 5: Final Push & Deploy
+## ✅ Tahap 5: Final Push & Deploy
 
-- [ ] Commit & push ke GitHub
-- [ ] Deploy di Railway
+- [x] Commit & push ke GitHub
+- [ ] Deploy di Railway (tunggu user login ke Railway)
 - [ ] Generate Domain
 - [ ] Tes fitur
